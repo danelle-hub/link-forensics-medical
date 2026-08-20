@@ -3,463 +3,291 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Link Forensics | Medico-Legal Expertise</title>
+    <title>Link Forensics | Coming Soon</title>
     <meta
       name="description"
-      content="Link Forensics provides independent, evidence-based medico-legal expertise with quality-controlled reporting, from assessment to testimony."
-    />
-    <meta
-      name="keywords"
-      content="medico-legal experts, forensic consulting, medical reports, litigation support, expert witnesses, South Africa"
+      content="Link Forensics is preparing a new website. Our medico-legal expertise and services will be available soon."
     />
     <meta name="author" content="Link Forensics" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-    <link rel="shortcut icon" href="favicon.ico" />
-    <link rel="canonical" href="https://linkforensics.co.za/" />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://linkforensics.co.za/" />
-    <meta property="og:title" content="Link Forensics | Medico-Legal Expertise" />
-    <meta
-      property="og:description"
-      content="Independent, evidence-based medico-legal consulting firm providing expert opinions for litigation and insurance matters."
-    />
-    <meta property="og:image" content="https://linkforensics.co.za/assets/logo.png" />
-
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://linkforensics.co.za/" />
-    <meta property="twitter:title" content="Link Forensics | Medico-Legal Expertise" />
-    <meta
-      property="twitter:description"
-      content="Independent, evidence-based medico-legal consulting firm providing expert opinions for litigation and insurance matters."
-    />
-    <meta property="twitter:image" content="https://linkforensics.co.za/assets/logo.png" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <style>
+      :root {
+        --ink: #243345;
+        --teal: #64cabf;
+        --teal-deep: #52b8ae;
+        --bg: #f6f7f3;
+        --panel: rgba(255, 255, 255, 0.74);
+        --text: #243345;
+        --muted: #53657a;
+        --line: rgba(36, 51, 69, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Sora", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top right, rgba(100, 202, 191, 0.18), transparent 24%),
+          radial-gradient(circle at left 18%, rgba(36, 51, 69, 0.06), transparent 25%),
+          var(--bg);
+        line-height: 1.65;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .page-shell {
+        position: relative;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+        overflow: hidden;
+      }
+
+      .page-shell::before,
+      .page-shell::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(18px);
+        pointer-events: none;
+      }
+
+      .page-shell::before {
+        width: 28rem;
+        height: 28rem;
+        left: -8rem;
+        top: 10rem;
+        background: rgba(100, 202, 191, 0.16);
+      }
+
+      .page-shell::after {
+        width: 30rem;
+        height: 30rem;
+        right: -10rem;
+        top: 3rem;
+        background: rgba(255, 255, 255, 0.72);
+      }
+
+      .content {
+        position: relative;
+        z-index: 1;
+        width: min(760px, 100%);
+        padding: clamp(1.5rem, 4vw, 2.5rem);
+        border: 1px solid var(--line);
+        border-radius: 2rem;
+        background: rgba(255, 255, 255, 0.56);
+        backdrop-filter: blur(18px);
+        box-shadow: 0 24px 60px rgba(36, 51, 69, 0.09);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        text-decoration: none;
+        margin-bottom: 1.5rem;
+      }
+
+      .brand img {
+        width: min(260px, 60vw);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin: 0 0 1rem;
+        color: var(--teal-deep);
+        font-size: 0.76rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 0.7rem;
+        height: 0.7rem;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--teal), #bfeee7);
+        box-shadow: 0 0 0 6px rgba(100, 202, 191, 0.12);
+      }
+
+      h1 {
+        margin: 0;
+        color: var(--ink);
+        font-size: clamp(2.9rem, 6vw, 5.5rem);
+        line-height: 0.96;
+        letter-spacing: -0.07em;
+      }
+
+      h1 span {
+        display: block;
+      }
+
+      .lead {
+        max-width: 42rem;
+        margin: 1.25rem 0 2rem;
+        color: var(--muted);
+        font-size: clamp(1rem, 1.9vw, 1.22rem);
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3.35rem;
+        padding: 0.9rem 1.5rem;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: #273445;
+        color: #fff;
+        box-shadow: 0 18px 28px rgba(39, 52, 69, 0.18);
+      }
+
+      .btn-secondary {
+        border: 1px solid rgba(36, 51, 69, 0.14);
+        background: rgba(255, 255, 255, 0.84);
+        color: var(--ink);
+      }
+
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+        margin-top: 2.2rem;
+        padding-top: 1.2rem;
+        border-top: 1px solid var(--line);
+      }
+
+      .meta-item {
+        min-width: 0;
+      }
+
+      .meta-item strong {
+        display: block;
+        margin-bottom: 0.2rem;
+        color: var(--ink);
+        font-size: 0.82rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .meta-item span {
+        color: var(--muted);
+        font-size: 0.97rem;
+      }
+
+      footer {
+        position: relative;
+        z-index: 1;
+        padding: 0 1rem 2rem;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 640px) {
+        .content {
+          padding: 1.4rem 1.25rem 1.5rem;
+          border-radius: 1.5rem;
+        }
+
+        .meta {
+          grid-template-columns: 1fr;
+        }
+
+        .actions {
+          flex-direction: column;
+        }
+
+        .btn {
+          width: 100%;
+        }
+      }
+    </style>
   </head>
   <body>
-    <div class="scroll-progress" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand" href="#top" aria-label="Link Forensics home">
+    <main class="page-shell">
+      <div class="content">
+        <a class="brand" href="/" aria-label="Link Forensics home">
           <img src="assets/logo.png" alt="Link Forensics logo" />
         </a>
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
-          Menu
-        </button>
-        <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#panel">Panel</a>
-          <a href="#process">Process</a>
-          <a href="#clients">Clients</a>
-          <a class="btn-nav" href="#contact">Contact</a>
-        </nav>
+
+        <p class="eyebrow">Launching soon</p>
+        <h1>
+          <span>Coming</span>
+          <span>Soon</span>
+        </h1>
+
+        <p class="lead">
+          We are preparing our new website and will soon be sharing our specialist medico-legal services,
+          expert panel, and contact details in a refreshed digital experience.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:admin@linkforensics.co.za">Email us</a>
+          <a class="btn btn-secondary" href="https://linkforensics.co.za">Visit website</a>
+        </div>
+
+        <div class="meta" aria-label="Key service highlights">
+          <div class="meta-item">
+            <strong>Expertise</strong>
+            <span>Medico-legal reporting</span>
+          </div>
+          <div class="meta-item">
+            <strong>Support</strong>
+            <span>Evidence-based guidance</span>
+          </div>
+          <div class="meta-item">
+            <strong>Contact</strong>
+            <span>admin@linkforensics.co.za</span>
+          </div>
+        </div>
       </div>
-    </header>
-
-    <main id="top">
-      <section class="hero section">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-glow hero-glow-left" data-parallax="0.1"></div>
-        <div class="hero-glow hero-glow-right" data-parallax="0.16"></div>
-        <div class="container hero-shell">
-          <div class="hero-copy reveal">
-            <p class="hero-badge">Link Forensics & Medico Legal</p>
-            <h1 class="hero-title">
-              <span>Precision</span>
-              <span>Medico-Legal</span>
-              <span class="hero-title-lockup">
-                <span class="hero-highlight">Expertise</span>
-                <span class="hero-title-tail">Delivered with Clarity.</span>
-              </span>
-            </h1>
-            <p class="hero-lead">
-              We serve as your direct link to a panel of vetted medico-legal experts, delivering reliable, quality-controlled opinions from assessment to testimony.
-            </p>
-            <div class="hero-cta">
-              <a class="btn btn-primary" href="#panel">
-                Explore our services
-              </a>
-              <a class="btn btn-secondary" href="#contact">Contact us</a>
-            </div>
-          </div>
-
-          <figure class="hero-media reveal" aria-hidden="true">
-            <div class="hero-media-ring"></div>
-            <div class="hero-visual">
-              <div class="hero-scanner-line"></div>
-              <div class="hero-visual-icon">
-                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="76" y="44" width="48" height="112" rx="14" fill="currentColor"/>
-                  <rect x="44" y="76" width="112" height="48" rx="14" fill="currentColor"/>
-                </svg>
-              </div>
-            </div>
-          </figure>
-        </div>
-      </section>
-
-      <section id="about" class="section">
-        <div class="container">
-          <div class="about-layout">
-            <div class="about-copy reveal">
-              <p class="eyebrow about-eyebrow">Who We Are</p>
-              <h2 class="about-title">
-                <span>Independent,</span>
-                <span class="about-title-accent">evidence-</span>
-                <span class="about-title-accent">based</span>
-                <span>medico-legal</span>
-                <span>consulting</span>
-              </h2>
-              <div class="about-text">
-                <p>
-                  Link Forensics is a specialised medico-legal consulting firm providing
-                  independent, evidence-based expert opinions for litigation and insurance matters.
-                </p>
-                <p>
-                  We work with a carefully selected panel of experienced professionals,
-                  supported by structured internal processes and quality control measures to ensure
-                  consistency, accuracy, and defensibility in every report.
-                </p>
-              </div>
-            </div>
-            <div class="about-showcase reveal">
-              <div class="about-image-frame">
-                <img
-                  src="assets/top-view-stethoscope-documents.jpg"
-                  alt="Medical stethoscope on legal documents"
-                />
-              </div>
-              <div class="about-feature-grid">
-                <article class="about-feature-card">
-                  <div class="about-feature-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 4H11V10H17V14H11V20H7V14H1V10H7V4Z" fill="currentColor"/></svg>
-                  </div>
-                  <h3>Clinical Accuracy</h3>
-                  <p>Technical precision in every diagnostic and forensic assessment.</p>
-                </article>
-                <article class="about-feature-card">
-                  <div class="about-feature-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L18 5.5V11C18 15.2 15.44 19.12 12 21C8.56 19.12 6 15.2 6 11V5.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 11.5L11.2 13.2L14.8 9.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </div>
-                  <h3>Consistent Quality</h3>
-                  <p>Structured internal reviews to ensure report defensibility.</p>
-                </article>
-                <article class="about-feature-card">
-                  <div class="about-feature-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8V12L14.5 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </div>
-                  <h3>Timely Delivery</h3>
-                  <p>Fast turnaround times without compromising evidentiary depth.</p>
-                </article>
-                <article class="about-feature-card">
-                  <div class="about-feature-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 7H5C5 10.3137 7.68629 13 11 13H13C16.3137 13 19 10.3137 19 7H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 13L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.5 13L17 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                  </div>
-                  <h3>Independent Opinions</h3>
-                  <p>Strictly objective viewpoints for insurance and litigation matters.</p>
-                </article>
-                <article class="about-feature-card">
-                  <div class="about-feature-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12H7L9.5 7L14.5 17L17 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  </div>
-                  <h3>Medico-Legal Assessments</h3>
-                  <p>Multidisciplinary evaluations across injury types and complexities.</p>
-                </article>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="services" class="section section-tint">
-        <div class="container">
-          <div class="section-intro reveal">
-            <p class="eyebrow">Our Medico-Legal Services</p>
-            <h2>Specialist support across every stage of a matter</h2>
-          </div>
-          <div class="card-grid reveal-group">
-            <article class="card reveal">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 3H13L17 7V19C17 20.1046 16.1046 21 15 21H8C6.89543 21 6 20.1046 6 19V5C6 3.89543 6.89543 3 8 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13 3V7H17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 16H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              <h3>Expert Reports</h3>
-              <p>Comprehensive medico-legal, forensic and actuarial reports aligned with court requirements.</p>
-            </article>
-            <article class="card reveal">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16.5 3.5A2.121 2.121 0 1 1 19.5 6.5L9 17L5 18L6 14L16.5 3.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              <h3>Addendums &amp; Joint Minutes</h3>
-              <p>Responsive turnaround on addendums and joint minutes.</p>
-            </article>
-            <article class="card reveal">
-              <svg class="card-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 7H5C5 10.3137 7.68629 13 11 13H13C16.3137 13 19 10.3137 19 7H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 13L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.5 13L17 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              <h3>Court &amp; Expert Testimony</h3>
-              <p>Professional and credible expert witness support.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="panel" class="section expert-panel-section">
-        <div class="expert-panel-pattern" aria-hidden="true"></div>
-        <div class="container expert-panel-shell">
-          <div class="expert-panel-header reveal">
-            <p class="eyebrow">Our Expert Panel</p>
-            <h2>Highly qualified professionals across key disciplines</h2>
-          </div>
-          <div class="expert-panel-grid">
-            <article class="expert-panel-card reveal">
-              <ul class="expert-panel-disciplines">
-                <li>Orthopaedic Surgeons</li>
-                <li>Industrial Psychologists</li>
-                <li>Occupational Therapists</li>
-                <li>Clinical Psychologists</li>
-                <li>Educational Psychologists</li>
-                <li>Speech and Language Therapists</li>
-                <li>Actuaries</li>
-                <li>Forensic Accountants</li>
-              </ul>
-            </article>
-            <article class="expert-panel-card reveal">
-              <h3>Every expert is selected for:</h3>
-              <ul class="expert-panel-criteria">
-                <li>Proven medico-legal experience</li>
-                <li>Professional registration and compliance</li>
-                <li>Clear, structured, and defensible reports</li>
-              </ul>
-              <p class="expert-panel-note">
-                All work is supported by internal review and quality control processes to ensure consistency across matters.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section why-section">
-        <div class="container why-shell">
-          <div class="why-header reveal">
-            <p class="eyebrow">Why Work With Us</p>
-            <h2>
-              <span>Built for legal clarity,</span>
-              <span>supported by best practice standards</span>
-            </h2>
-          </div>
-          <div class="why-grid">
-            <article class="why-card reveal">
-              <div class="why-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4L14.4 6.1L17.5 5.8L18.2 8.8L20.8 10.4L19.4 13.1L19.9 16.2L16.9 16.8L15 19.3L12 18L9 19.3L7.1 16.8L4.1 16.2L4.6 13.1L3.2 10.4L5.8 8.8L6.5 5.8L9.6 6.1L12 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              </div>
-              <h3>Quality-Controlled Outputs</h3>
-              <p>Structured review processes ensure consistency and accuracy across every case profile.</p>
-            </article>
-            <article class="why-card reveal">
-              <div class="why-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 7H5C5 10.3137 7.68629 13 11 13H13C16.3137 13 19 10.3137 19 7H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 13L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.5 13L17 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </div>
-              <h3>Independent &amp; Objective</h3>
-              <p>Unbiased expert opinions grounded in evidence, providing the neutrality required for litigation.</p>
-            </article>
-            <article class="why-card reveal">
-              <div class="why-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="2"/><path d="M12 8V12L14.5 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <h3>Efficient Turnaround Times</h3>
-              <p>Designed to reduce delays in litigation workflows, ensuring you meet critical deadlines without fail.</p>
-            </article>
-            <article class="why-card why-card-wide reveal">
-              <div class="why-card-wide-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 12L10 15L17 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 7H4C4 11.4183 7.58172 15 12 15H14C18.4183 15 22 11.4183 22 7H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 15L8 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 15L16 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </div>
-              <div>
-                <h3>End-to-End Coordination</h3>
-                <p>We manage the full expert process from initial selection and briefing through to final delivery, letting your team focus on strategy.</p>
-              </div>
-            </article>
-            <article class="why-card why-card-featured reveal">
-              <div class="why-card-icon why-card-icon-featured" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M12 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <path d="M7 7H5C5 10.3137 7.68629 13 11 13H13C16.3137 13 19 10.3137 19 7H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path d="M8.5 13L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <path d="M15.5 13L17 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <div class="why-featured-mark" aria-hidden="true">
-                <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M70 28V112" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
-                  <path d="M42 44H98" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
-                  <path d="M48 52L32 76H64L48 52Z" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/>
-                  <path d="M92 52L76 76H108L92 52Z" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/>
-                  <path d="M52 92H88" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <h3>Court-Ready Reporting</h3>
-              <p>Clear, defensible, and professionally presented reports that stand up to the most rigorous legal scrutiny.</p>
-            </article>
-          </div>
-          <div class="why-footer reveal">
-            <span class="why-footer-label">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L18 5.5V11C18 15.2 15.44 19.12 12 21C8.56 19.12 6 15.2 6 11V5.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              Certified Medico-Legal Standards
-            </span>
-          </div>
-        </div>
-      </section>
-
-      <section id="process" class="section process-bg">
-        <div class="bg-overlay"></div>
-        <div class="container">
-          <div class="process-frame reveal">
-            <div class="process-header">
-              <p class="eyebrow process-eyebrow">Structured. Controlled. Reliable.</p>
-              <h2 class="process-title">Our process</h2>
-              <p class="process-lead">
-                We deliver clinical excellence through a meticulously managed workflow,
-                ensuring every report meets the highest standards of accuracy and
-                compliance.
-              </p>
-            </div>
-            <ol class="process-steps">
-              <li class="process-step">
-                <div class="process-step-badge" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 3H13L17 7V19C17 20.1046 16.1046 21 15 21H8C6.89543 21 6 20.1046 6 19V5C6 3.89543 6.89543 3 8 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13 3V7H17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 16H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                </div>
-                <p class="process-step-number">Step 01</p>
-                <h3>Instruction Received</h3>
-                <p>We assess the brief and define the scope of instruction carefully.</p>
-              </li>
-              <li class="process-step">
-                <div class="process-step-badge" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 11C17.6569 11 19 9.65685 19 8C19 6.34315 17.6569 5 16 5C14.3431 5 13 6.34315 13 8C13 9.65685 14.3431 11 16 11Z" stroke="currentColor" stroke-width="2"/><path d="M8 12C9.65685 12 11 10.6569 11 9C11 7.34315 9.65685 6 8 6C6.34315 6 5 7.34315 5 9C5 10.6569 6.34315 12 8 12Z" stroke="currentColor" stroke-width="2"/><path d="M3 18C3 15.7909 4.79086 14 7 14H9C11.2091 14 13 15.7909 13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 17C12.2706 15.8008 13.3418 15 14.5714 15H17.4286C18.6582 15 19.7294 15.8008 20 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                </div>
-                <p class="process-step-number">Step 02</p>
-                <h3>Expert Allocation</h3>
-                <p>A suitable expert is selected from our panel based on specific requirements.</p>
-              </li>
-              <li class="process-step">
-                <div class="process-step-badge" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 4V8C16 10.2091 14.2091 12 12 12C9.79086 12 8 10.2091 8 8V4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 4H6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 4H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M12 12V15.5C12 17.433 13.567 19 15.5 19H16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 19C17.8807 19 19 17.8807 19 16.5C19 15.1193 17.8807 14 16.5 14C15.1193 14 14 15.1193 14 16.5C14 17.8807 15.1193 19 16.5 19Z" stroke="currentColor" stroke-width="2"/><path d="M12 15.5C12 17.9853 9.98528 20 7.5 20C5.01472 20 3 17.9853 3 15.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </div>
-                <p class="process-step-number">Step 03</p>
-                <h3>Assessment Conducted</h3>
-                <p>Comprehensive evaluation and rigorous collateral review by the assigned expert.</p>
-              </li>
-              <li class="process-step">
-                <div class="process-step-badge" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 5H20V17H4V5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7 8H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 11H11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 10L18 12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 19H4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-                </div>
-                <p class="process-step-number">Step 04</p>
-                <h3>Quality Control</h3>
-                <p>Internal checks ensure consistency, clarity and full legal compliance.</p>
-              </li>
-              <li class="process-step">
-                <div class="process-step-badge" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 3L10 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 3L14 21L10 14L3 10L21 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-                </div>
-                <p class="process-step-number">Step 05</p>
-                <h3>Delivery &amp; Support</h3>
-                <p>Addendums, joint minutes, and testimony support provided as required.</p>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      <section id="clients" class="section clients-section">
-        <div class="container clients-shell">
-          <div class="clients-header reveal">
-            <p class="eyebrow">Our Clients</p>
-            <h2>
-              <span>Trusted by legal practitioners</span>
-              <span>and insurers</span>
-            </h2>
-          </div>
-          <div class="clients-pill-row reveal">
-            <span class="client-pill">
-              <span class="client-pill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 4V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 7H5C5 10.3137 7.68629 13 11 13H13C16.3137 13 19 10.3137 19 7H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 13L7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15.5 13L17 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </span>
-              Attorneys (Plaintiff &amp; Defence)
-            </span>
-            <span class="client-pill">
-              <span class="client-pill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L18 5.5V11C18 15.2 15.44 19.12 12 21C8.56 19.12 6 15.2 6 11V5.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-              </span>
-              Insurance Companies
-            </span>
-
-            <span class="client-pill">
-              <span class="client-pill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 20H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 20V9" stroke="currentColor" stroke-width="2"/><path d="M12 20V5" stroke="currentColor" stroke-width="2"/><path d="M17 20V12" stroke="currentColor" stroke-width="2"/><path d="M5 9H9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 5H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              </span>
-              Corporate &amp; Employer Claims (COID)
-            </span>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section contact-section">
-        <div class="container contact-shell">
-          <div class="contact-content reveal">
-            <div class="contact-text">
-              <p class="eyebrow">Get in Touch</p>
-              <h2 class="contact-heading">
-                <span>Discuss your</span>
-                <span>medico-legal matter</span>
-                <span>with us</span>
-              </h2>
-              <p class="contact-description">
-                Reach out for expert coordination, quality-controlled
-                reporting, and dependable litigation support.
-              </p>
-            </div>
-            <div class="contact-actions">
-              <a class="contact-mail" href="mailto:admin@linkforensics.co.za">
-                admin@linkforensics.co.za
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-wrap">
-        <p>© <span id="year"></span> Link Forensics. All rights reserved.</p>
-      </div>
-    </footer>
+    <footer>© <span id="year">2026</span> Link Forensics. All rights reserved.</footer>
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Link Forensics",
-        "description": "Independent, evidence-based medico-legal consulting firm providing expert opinions for litigation and insurance matters",
-        "url": "https://linkforensics.co.za",
-        "logo": "https://linkforensics.co.za/assets/logo.png",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "ZA"
-        },
-        "serviceType": "Medico-Legal Consulting",
-        "areaServed": "ZA",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "email": "admin@linkforensics.co.za",
-          "contactType": "customer service"
-        },
-        "sameAs": []
-      }
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
     </script>
-    <script src="script.js"></script>
   </body>
 </html>
